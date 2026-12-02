@@ -88,11 +88,11 @@
   ],
   "dataset_id": "wnau-xrqi",
   "endpoint": "https://data.colorado.gov/resource/wnau-xrqi.json",
-  "fetched_at": "2026-11-30T22:31:17.654383+00:00",
+  "fetched_at": "2026-12-02T06:52:46.874112+00:00",
   "resolved": {
     "amount_field": "amount",
     "date_field": "paymentdate",
     "vendor_field": "payee"
   },
-  "rows_updated_at": 1793808776
+  "rows_updated_at": 1796128925
 }
