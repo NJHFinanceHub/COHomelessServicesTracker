@@ -597,8 +597,8 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-08T21:21:02.523707+00:00",
-    "last_checkbook_fetch_at": "2026-12-08T21:21:02.437532+00:00",
+    "generated_at": "2026-12-10T00:04:20.262924+00:00",
+    "last_checkbook_fetch_at": "2026-12-10T00:04:20.203368+00:00",
     "n_payments": 483,
     "n_recipients": 20,
     "n_seeds": 30,
