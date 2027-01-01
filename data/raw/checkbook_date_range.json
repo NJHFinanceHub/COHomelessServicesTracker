@@ -1,7 +1,7 @@
 {
   "dataset_id": "wnau-xrqi",
   "endpoint": "https://data.colorado.gov/resource/wnau-xrqi.json",
-  "fetched_at": "2026-12-31T17:10:01.408844+00:00",
+  "fetched_at": "2027-01-01T17:22:30.055456+00:00",
   "max_date": "2025-03-10T00:00:00.000",
   "min_date": "2025-01-02T00:00:00.000",
   "n_total_rows": 28000,
